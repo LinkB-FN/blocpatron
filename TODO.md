@@ -1,0 +1,6 @@
+- [x] Add CounterReset event to lib/counter/counter_event.dart
+- [x] Update lib/counter/counter_bloc.dart to handle CounterReset event
+- [x] Update lib/main.dart to add reset button in the UI
+- [x] Add CounterDecremented event to lib/counter/counter_event.dart
+- [x] Update lib/counter/counter_bloc.dart to handle CounterDecremented event
+- [x] Update lib/main.dart to add decrement button in the UI
